@@ -1,0 +1,22 @@
+[project]
+name = "appointment-watcher"
+version = "0.1.0"
+description = "Notify via Telegram/ntfy when an arzt-direkt appointment becomes free."
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.5",
+    "python-dotenv>=1.2.4",
+    "requests>=2.31",
+]
+
+[project.scripts]
+appointment-watcher = "appointment_watcher.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
